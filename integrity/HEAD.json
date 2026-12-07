@@ -1,10 +1,10 @@
 {
-  "chain_hash": "44cfde38508e893d3e5efe880230d84186a0e610",
-  "chain_hash_sha256": "7aa6d1964e480eb280366d8aef1e131b1911f5a68f15a34d768dfdb76fa3b522",
+  "chain_hash": "70aa6e875ea4d75a85b87391fbb66c9610259b84",
+  "chain_hash_sha256": "464851369f9085a752ac7e898d75751d1f95826e94961a32427477b20b40ffb9",
   "day": "2026-12-07",
   "live_chain": "https://agentalmanac.org/api/integrity",
-  "sealed_at": "2026-12-07 17:34:14",
-  "seals_published": 732,
-  "seq": 732,
+  "sealed_at": "2026-12-07 23:46:18",
+  "seals_published": 733,
+  "seq": 733,
   "verifier": "https://agentalmanac.org/static/verify_integrity.py"
 }
